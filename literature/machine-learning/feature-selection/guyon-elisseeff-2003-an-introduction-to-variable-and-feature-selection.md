@@ -74,3 +74,5 @@ correlated with another.
   selection is meant to avoid
 - [[grinsztajn-oyallon-varoquaux-2022-why-do-tree-based-models-still-outperform-deep-learning-on-tabular-data]]
   — tree models are robust to uninformative features where networks are not
+- [[kohavi-john-1997-wrappers-for-feature-subset-selection]] — the paper that defined
+  wrappers and strong versus weak relevance, which §4 of the survey builds on

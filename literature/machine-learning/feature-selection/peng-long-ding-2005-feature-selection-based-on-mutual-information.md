@@ -65,3 +65,6 @@ is a practical template for selection on a fixed budget.
   fix the redundancy problem it describes
 - [[klusowski-2019-analyzing-cart]] — what a tree's built-in importance measures, the
   embedded alternative to a mutual-information filter
+- [[brown-pocock-zhao-lujan-2012-conditional-likelihood-maximisation]] — shows mRMR is
+  one low-order approximation of a conditional-likelihood objective, and compares it with
+  JMI and CMIM
