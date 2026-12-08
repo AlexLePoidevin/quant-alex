@@ -51,5 +51,7 @@
  "tail-risk/ambrus-capital-2025-marketing-vs-math-solutions-based-vs-alpha-focused-tail-risk-hedging": "tail-risk/tail-hedging/ambrus-capital-2025-marketing-vs-math-solutions-based-vs-alpha-focused-tail-risk-hedging",
  "tail-risk/cole-2017-volatility-and-the-alchemy-of-risk": "tail-risk/volatility-and-market-structure/cole-2017-volatility-and-the-alchemy-of-risk",
  "reflexivity-and-market-history/soros-2013": "bear-markets/crises-and-crashes/soros-2013",
- "reflexivity-and-market-history/index": "bear-markets/index"
+ "reflexivity-and-market-history/index": "bear-markets/index",
+ "machine-learning/tree-ensembles-and-tabular-data/guyon-elisseeff-2003-an-introduction-to-variable-and-feature-selection": "machine-learning/feature-selection/guyon-elisseeff-2003-an-introduction-to-variable-and-feature-selection",
+ "machine-learning/tree-ensembles-and-tabular-data/peng-long-ding-2005-feature-selection-based-on-mutual-information": "machine-learning/feature-selection/peng-long-ding-2005-feature-selection-based-on-mutual-information"
 }
