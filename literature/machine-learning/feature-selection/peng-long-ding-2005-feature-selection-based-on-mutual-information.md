@@ -68,3 +68,6 @@ is a practical template for selection on a fixed budget.
 - [[brown-pocock-zhao-lujan-2012-conditional-likelihood-maximisation]] — shows mRMR is
   one low-order approximation of a conditional-likelihood objective, and compares it with
   JMI and CMIM
+- [[yamada-jitkrittum-sigal-xing-sugiyama-2014-hsic-lasso]] — HSIC Lasso, the same
+  relevance-minus-redundancy idea solved as one convex problem with a kernel dependence
+  measure

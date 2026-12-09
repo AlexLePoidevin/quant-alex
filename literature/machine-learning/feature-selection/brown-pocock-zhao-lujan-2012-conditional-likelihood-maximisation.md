@@ -63,3 +63,5 @@ with and without a feature measures directly.
   which this framework links to the Markov blanket
 - [[guyon-elisseeff-2003-an-introduction-to-variable-and-feature-selection]] — the survey
   whose features-useful-only-together examples motivate the class-conditional term
+- [[yamada-jitkrittum-sigal-xing-sugiyama-2014-hsic-lasso]] — a kernel, convex relative of
+  mRMR with the same pairwise relevance and redundancy terms
