@@ -14,7 +14,7 @@ measurement there.**
 | `theory` | Why structure must exist, and what "a factor" formally is |
 | `what-the-factors-are` | The types: market, industry, macroeconomic, characteristic, specific |
 | `how-much-is-common` | How much of a return is shared vs the company's own |
-| `factor-zoo` | How many of the published factors are real |
+| `factor-zoo` | How many of the published factors are real, and how their premia change as arbitrage capital crowds in |
 | `machine-learning-factor-models` | Factor models with time-varying, nonlinear loadings: IPCA and autoencoders |
 
 > ⚠️ **Standing caveat.** Notes marked *To read* were written from general knowledge of what

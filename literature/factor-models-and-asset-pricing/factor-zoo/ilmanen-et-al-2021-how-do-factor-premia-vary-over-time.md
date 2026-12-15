@@ -68,3 +68,4 @@ gross, with the cost argument done by break-even rather than a cost model.
 - [[blitz-2021-the-quant-crisis-of-2018-2020]] — a close look at the worst recent factor drawdown
 - [[graham-harvey-2018-the-equity-risk-premium-in-2018]] — survey-based equity premium expectations that barely move with the business cycle
 - [[rahelan-2019-taking-the-stag-out-of-stagflation]] — trend-timing equity factors across 23 countries, which adds nothing after costs
+- [[lou-polk-2022-comomentum]] — crowding, measured from returns, as a reason momentum premia vary over time

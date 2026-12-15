@@ -20,3 +20,7 @@ arbitrage capital arriving once the result is public.
 Factors are not fixed features of nature — they **erode when observed**. That is the
 reflexivity argument with a measurement attached, and it is the reason the census of modes
 should be expected to change over time rather than converge to a constant.
+
+## Links
+
+- [[lou-polk-2022-comomentum]] — measures the arbitrage capital in a strategy from excess return correlation
