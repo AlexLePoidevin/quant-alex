@@ -30,7 +30,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "literature"
+SRC = Path(os.environ.get("LIT_SRC", ROOT / "literature")).resolve()   # source folder (default literature/)
 
 H1 = re.compile(r"\A\s*#\s+(.+?)\s*\n")
 PDF = re.compile(r"`([^`/]+\.pdf)`")
