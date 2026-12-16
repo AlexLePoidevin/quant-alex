@@ -76,3 +76,5 @@ correlated with another.
   — tree models are robust to uninformative features where networks are not
 - [[kohavi-john-1997-wrappers-for-feature-subset-selection]] — the paper that defined
   wrappers and strong versus weak relevance, which §4 of the survey builds on
+- [[strobl-boulesteix-zeileis-hothorn-2007-bias-in-random-forest-variable-importance-measures]]
+  — why tree importance scores favour variables with many split points, and an unbiased fix
