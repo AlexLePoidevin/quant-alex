@@ -65,3 +65,5 @@ with and without a feature measures directly.
   whose features-useful-only-together examples motivate the class-conditional term
 - [[yamada-jitkrittum-sigal-xing-sugiyama-2014-hsic-lasso]] — a kernel, convex relative of
   mRMR with the same pairwise relevance and redundancy terms
+- [[strobl-boulesteix-kneib-augustin-zeileis-2008-conditional-variable-importance-for-random-forests]]
+  — the marginal-versus-conditional distinction for random-forest permutation importance

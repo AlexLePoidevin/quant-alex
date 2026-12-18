@@ -77,3 +77,6 @@ the noise matches the real features' type. Repeated permutations should be avera
   features by retraining without them rather than by a model's internal scores
 - [[freytsis-perelstein-san-2024-anomaly-detection-in-the-presence-of-irrelevant-features]]
   — trees ignoring pure-noise features in practice, with importance used to check it
+- [[strobl-boulesteix-kneib-augustin-zeileis-2008-conditional-variable-importance-for-random-forests]]
+  — the follow-up: permutation importance also overstates correlated features; a
+  conditional permutation fixes most of it

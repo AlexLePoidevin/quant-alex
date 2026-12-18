@@ -69,3 +69,6 @@ open search, and a final test on data never used for selection.
 - [[brown-pocock-zhao-lujan-2012-conditional-likelihood-maximisation]] — places strong
   relevance in the likelihood framework (the Markov blanket)
 - [[klusowski-2019-analyzing-cart]] — what a tree's split-based importance measures
+- [[strobl-boulesteix-kneib-augustin-zeileis-2008-conditional-variable-importance-for-random-forests]]
+  — conditional permutation importance: whether a feature adds anything given its
+  correlated neighbours
