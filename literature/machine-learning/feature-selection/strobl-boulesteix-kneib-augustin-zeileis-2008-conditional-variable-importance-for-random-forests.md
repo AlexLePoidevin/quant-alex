@@ -77,3 +77,5 @@ cluster itself has been kept.
   marginal-versus-conditional distinction for mutual-information filters
 - [[guyon-elisseeff-2003-an-introduction-to-variable-and-feature-selection]] — redundancy
   and correlated variables in feature selection, and random probes as a null
+- [[li-wang-basu-kumbier-yu-2019-a-debiased-mdi-feature-importance-measure-for-random-forests]]
+  — debiasing impurity importance out of bag; correlated features left open

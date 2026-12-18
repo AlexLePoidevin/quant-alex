@@ -80,3 +80,6 @@ the noise matches the real features' type. Repeated permutations should be avera
 - [[strobl-boulesteix-kneib-augustin-zeileis-2008-conditional-variable-importance-for-random-forests]]
   — the follow-up: permutation importance also overstates correlated features; a
   conditional permutation fixes most of it
+- [[li-wang-basu-kumbier-yu-2019-a-debiased-mdi-feature-importance-measure-for-random-forests]]
+  — the theory behind the impurity bias (it grows with depth and the number of cutpoints)
+  and an out-of-bag fix

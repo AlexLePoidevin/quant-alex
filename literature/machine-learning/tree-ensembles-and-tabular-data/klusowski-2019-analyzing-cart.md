@@ -96,3 +96,5 @@ the tree. If an interaction is suspected, adding it as an explicit feature helps
 - [[strobl-boulesteix-zeileis-hothorn-2007-bias-in-random-forest-variable-importance-measures]]
   — impurity (MDI) importance is biased toward variables with many cutpoints; permutation
   importance plus conditional inference trees fix it
+- [[li-wang-basu-kumbier-yu-2019-a-debiased-mdi-feature-importance-measure-for-random-forests]]
+  — the finite-sample bias of MDI toward noise features, and an out-of-bag correction
